@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/map_bg"
+    android:fillViewport="true"
+    tools:context=".RidePartner">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+                <!-- সার্চ বক্স কন্টেইনার -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="15dp"
+                    android:orientation="vertical"
+                    android:backgroundTint="#A4F4CF"
+                    android:background="@drawable/rounded_bg"
+                    android:padding="18dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_marginBottom="15dp"
+                            android:gravity="center"
+                            android:text="Find Your Favourite Ride Partner"
+                            android:textColor="#000000"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
+
+                        <!-- Current Location -->
+                        <EditText
+                            android:id="@+id/etSearchLocation"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginBottom="10dp"
+                            android:background="#FFFFFF"
+                            android:hint="📍 Start Location"
+                            android:inputType="text"
+                            android:paddingHorizontal="10dp"
+                            android:textSize="15sp" />
+
+                        <!-- Destination -->
+                        <EditText
+                            android:id="@+id/etSearchDestination"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginBottom="10dp"
+                            android:background="#FFFFFF"
+                            android:hint="🎯 Destination"
+                            android:inputType="text"
+                            android:paddingHorizontal="10dp"
+                            android:textSize="15sp" />
+
+                        <!-- Time Picker Button -->
+                        <Button
+                            android:id="@+id/btnSearchTime"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginBottom="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="⏰ Select Time (e.g. 09:00 AM)"
+                            android:textColor="#000000"
+                            android:textSize="14sp" />
+
+                        <!-- Days Selection Header -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="6dp"
+                            android:text="📅 Select Days:"
+                            android:textColor="#000000"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <!-- Saturday to Friday Checkboxes -->
+                        <GridLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="15dp"
+                            android:columnCount="2">
+
+                                <CheckBox
+                                    android:id="@+id/cbSearchSaturday"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:text="Saturday"
+                                    android:textColor="#000000" />
+
+                                <CheckBox
+                                    android:id="@+id/cbSearchSunday"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:text="Sunday"
+                                    android:textColor="#000000" />
+
+                                <CheckBox
+                                    android:id="@+id/cbSearchMonday"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:text="Monday"
+                                    android:textColor="#000000" />
+
+                                <CheckBox
+                                    android:id="@+id/cbSearchTuesday"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:text="Tuesday"
+                                    android:textColor="#000000" />
+
+                                <CheckBox
+                                    android:id="@+id/cbSearchWednesday"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:text="Wednesday"
+                                    android:textColor="#000000" />
+
+                                <CheckBox
+                                    android:id="@+id/cbSearchThursday"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:text="Thursday"
+                                    android:textColor="#000000" />
+
+                                <CheckBox
+                                    android:id="@+id/cbSearchFriday"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:text="Friday"
+                                    android:textColor="#000000" />
+                        </GridLayout>
+
+                        <!-- Find Button -->
+                        <Button
+                            android:id="@+id/btnFindPartner"
+                            android:layout_width="match_parent"
+                            android:layout_height="44dp"
+                            android:backgroundTint="#43A047"
+                            android:text="🔍 FIND RIDE PARTNER"
+                            android:textColor="#FAFAFA"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                </LinearLayout>
+
+
+                <!-- ম্যাচিং পার্টনারদের রেজাল্ট দেখানোর লিস্ট -->
+                <ListView
+                    android:id="@+id/lvPartners"
+                    android:layout_width="match_parent"
+                    android:layout_height="350dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@android:color/transparent"
+                    android:divider="@android:color/transparent"
+                    android:dividerHeight="4dp"
+                    android:nestedScrollingEnabled="true" />
+
+        </LinearLayout>
+</ScrollView>

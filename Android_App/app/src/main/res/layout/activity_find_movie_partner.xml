@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:fillViewport="true"
+    tools:context=".FindMoviePartner">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:text="Together"
+            android:textColor="#000000"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Search Form Card (Green Theme) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_bg"
+            android:backgroundTint="#E8F5E9"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="18dp"
+                android:text="🎬 Find Movie Partner"
+                android:textColor="#1B5E20"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <!-- Movie Name (Required) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Movie Name *"
+                android:textColor="#2E7D32"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSearchMovieName"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp"
+                android:background="#FFFFFF"
+                android:hint="🎥 e.g. Toofan / Dune Part Two"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Date Picker (Required) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Select Date *"
+                android:textColor="#2E7D32"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnSearchMovieDate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="start|center_vertical"
+                android:paddingHorizontal="14dp"
+                android:text="📅 Select Date (Required)"
+                android:textAllCaps="false"
+                android:textColor="#212121"
+                android:textSize="15sp" />
+
+            <!-- Show Time Picker (Optional for Ranking) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Select Show Time (Optional)"
+                android:textColor="#2E7D32"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnSearchMovieTime"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="start|center_vertical"
+                android:paddingHorizontal="14dp"
+                android:text="⏰ Select Time (Optional)"
+                android:textAllCaps="false"
+                android:textColor="#212121"
+                android:textSize="15sp" />
+
+            <!-- Cineplex / Hall Name (Optional for Ranking) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Cineplex / Hall Name (Optional)"
+                android:textColor="#2E7D32"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSearchCineplex"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="20dp"
+                android:background="#FFFFFF"
+                android:hint="🍿 Cineplex / Hall Name (Optional)"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Search Button -->
+            <Button
+                android:id="@+id/btnSearchMoviePartner"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#2E7D32"
+                android:text="🔍 FIND MOVIE PARTNER"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- ম্যাচিং পার্টনারদের রেজাল্ট লিস্ট -->
+        <ListView
+            android:id="@+id/lvMoviePartners"
+            android:layout_width="match_parent"
+            android:layout_height="380dp"
+            android:layout_marginTop="14dp"
+            android:background="@android:color/transparent"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="4dp"
+            android:nestedScrollingEnabled="true" />
+
+    </LinearLayout>
+</ScrollView>

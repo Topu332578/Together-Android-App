@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:fillViewport="true"
+    tools:context=".SetBloodInfo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:text="Together"
+            android:textColor="#000000"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Main Card Container (Red/Coral Theme) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_bg"
+            android:backgroundTint="#FFEBEE"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="20dp"
+                android:text="🩸 Set Blood Donor Info"
+                android:textColor="#B71C1C"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <!-- Donor Name (Auto-filled from Profile) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Donor Name *"
+                android:textColor="#C62828"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etDonorName"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:background="#FFFFFF"
+                android:hint="👤 Loading your name..."
+                android:inputType="textPersonName"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Blood Group Dropdown -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Select Blood Group *"
+                android:textColor="#C62828"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spDonorBloodGroup"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:background="#FFFFFF"
+                android:paddingHorizontal="12dp" />
+
+            <!-- District -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="District *"
+                android:textColor="#C62828"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etDonorDistrict"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:background="#FFFFFF"
+                android:hint="🏙️ e.g. Dhaka / Gazipur / Savar"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Area -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Area / Location *"
+                android:textColor="#C62828"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etDonorArea"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:background="#FFFFFF"
+                android:hint="📍 e.g. Asulia / Mirpur 10 / Dhanmondi"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Last Donation Date -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Last Donation Date"
+                android:textColor="#C62828"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnSelectLastDonationDate"
+                    android:layout_width="0dp"
+                    android:layout_height="53dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#FFFFFF"
+                    android:gravity="start|center_vertical"
+                    android:paddingHorizontal="14dp"
+                    android:text="📅 Never Donated (Tap to select)"
+                    android:textAllCaps="false"
+                    android:textColor="#212121"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btnResetNeverDonated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="53dp"
+                    android:layout_marginStart="6dp"
+                    android:backgroundTint="#757575"
+                    android:text="Never"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Submit Button -->
+            <Button
+                android:id="@+id/btnSaveBloodInfo"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#C62828"
+                android:text="✅ SET BLOOD INFO"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- সেট করা ডোনার তথ্য দেখানোর সেকশন -->
+        <TextView
+            android:id="@+id/tvBloodInfoHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="10dp"
+            android:text="❤️ Your Active Donor Profile"
+            android:textColor="#B71C1C"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <!-- এখানে ডায়নামিকভাবে ইউজারের সেট করা ব্লাড ডোনার কার্ড যোগ হবে -->
+        <LinearLayout
+            android:id="@+id/llUserBloodContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:fillViewport="true"
+    tools:context=".SetSportsInfo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:text="Together"
+            android:textColor="#000000"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Main Card Container (Form) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_bg"
+            android:backgroundTint="#F3E5F5"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="20dp"
+                android:text="⚽ Set Your Sport Info"
+                android:textColor="#6A1B9A"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <!-- Sport Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Select Sport Name"
+                android:textColor="#4A148C"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spSportName"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:background="#FFFFFF"
+                android:paddingHorizontal="12dp" />
+
+            <!-- Custom Sport Name (Other সিলেক্ট করলে দেখাবে) -->
+            <EditText
+                android:id="@+id/etCustomSportName"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:background="#FFFFFF"
+                android:hint="✍️ Enter Sport Name (e.g. Table Tennis)"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp"
+                android:visibility="gone" />
+
+            <!-- Date Picker Button -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Select Date"
+                android:textColor="#4A148C"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnSelectSportDate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="start|center_vertical"
+                android:paddingHorizontal="14dp"
+                android:text="📅 Select Date (e.g. 20 Nov 2026)"
+                android:textAllCaps="false"
+                android:textColor="#212121"
+                android:textSize="15sp" />
+
+            <!-- Time Picker Button -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Select Time"
+                android:textColor="#4A148C"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnSelectSportTime"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="start|center_vertical"
+                android:paddingHorizontal="14dp"
+                android:text="⏰ Select Time (e.g. 04:30 PM)"
+                android:textAllCaps="false"
+                android:textColor="#212121"
+                android:textSize="15sp" />
+
+            <!-- Stadium / Ground Name (Optional) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Stadium / Field Location (Optional)"
+                android:textColor="#4A148C"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etStadiumLocation"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="24dp"
+                android:background="#FFFFFF"
+                android:hint="🏟️ e.g. DIU Central Field / Mirpur Stadium"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Submit Button -->
+            <Button
+                android:id="@+id/btnSaveSportInfo"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#7B1FA2"
+                android:text="✅ SET SPORT INFO"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- সেট করা খেলার তালিকা দেখানোর সেকশন -->
+        <TextView
+            android:id="@+id/tvSportsHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="10dp"
+            android:text="🏆 Your Scheduled Sports"
+            android:textColor="#6A1B9A"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <!-- এখানে ডায়নামিকভাবে ইউজারের সেট করা সব খেলার তথ্য কার্ড আকারে যোগ হবে -->
+        <LinearLayout
+            android:id="@+id/llUserSportsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp" />
+
+    </LinearLayout>
+</ScrollView>

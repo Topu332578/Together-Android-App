@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:fillViewport="true"
+    tools:context=".FindBloodPartner">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:text="Together"
+            android:textColor="#000000"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Search Form Card (Red/Coral Theme) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_bg"
+            android:backgroundTint="#FFEBEE"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="18dp"
+                android:text="🏥 Find Blood Donor"
+                android:textColor="#B71C1C"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <!-- Blood Group (Required) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Select Blood Group *"
+                android:textColor="#C62828"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spSearchBloodGroup"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp"
+                android:background="#FFFFFF"
+                android:paddingHorizontal="12dp" />
+
+            <!-- District (Optional for Ranking) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="District (Optional)"
+                android:textColor="#C62828"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSearchDonorDistrict"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp"
+                android:background="#FFFFFF"
+                android:hint="🏙️ e.g. Dhaka / Gazipur (Optional)"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Area (Optional for Ranking) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Area / Location (Optional)"
+                android:textColor="#C62828"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSearchDonorArea"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="20dp"
+                android:background="#FFFFFF"
+                android:hint="📍 e.g. Uttara / Mirpur (Optional)"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp"
+                android:textSize="15sp" />
+
+            <!-- Search Button -->
+            <Button
+                android:id="@+id/btnSearchBloodDonor"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#C62828"
+                android:text="🔍 SEARCH BLOOD DONOR"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- ম্যাচিং ডোনারদের রেজাল্ট লিস্ট -->
+        <ListView
+            android:id="@+id/lvBloodDonors"
+            android:layout_width="match_parent"
+            android:layout_height="380dp"
+            android:layout_marginTop="14dp"
+            android:background="@android:color/transparent"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="4dp"
+            android:nestedScrollingEnabled="true" />
+
+    </LinearLayout>
+</ScrollView>
