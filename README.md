@@ -2,7 +2,7 @@
 
 **Developer:** Md. Touhidul Islam (ID: 0242310005101963)  
 **Department:** Computer Science and Engineering, Daffodil International University (DIU)  
-**Supervisors:** Mr. Saiful Islam (Assistant Professor) & Md. Mezbaul Islam Zion (Lecturer)
+**Supervisors:** Mr. Saiful Islam (Assistant Professor) 
 
 ## Key Features
 - **Weighted Ride Partner Matching:** Matches daily commuters based on route, time, and days using Soundex & Levenshtein fuzzy string matching.
